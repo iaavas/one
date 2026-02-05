@@ -1,0 +1,59 @@
+{
+  "levelId": 17,
+  "worldId": 1,
+  "minMoves": 4,
+  "dots": [
+    {
+      "id": 1,
+      "x": -2.25,
+      "y": -0.75,
+      "type": 1,
+      "lockedIndex": 0,
+      "junctionDirMask": 0,
+      "portalId": 0
+    },
+    {
+      "id": 2,
+      "x": -0.75,
+      "y": -0.75,
+      "type": 0,
+      "lockedIndex": 0,
+      "junctionDirMask": 0,
+      "portalId": 0
+    },
+    {
+      "id": 3,
+      "x": 0.75,
+      "y": -0.75,
+      "type": 0,
+      "lockedIndex": 0,
+      "junctionDirMask": 0,
+      "portalId": 0
+    },
+    {
+      "id": 4,
+      "x": 2.25,
+      "y": 0.75,
+      "type": 0,
+      "lockedIndex": 0,
+      "junctionDirMask": 0,
+      "portalId": 0
+    },
+    {
+      "id": 5,
+      "x": 0.75,
+      "y": 0.75,
+      "type": 2,
+      "lockedIndex": 0,
+      "junctionDirMask": 0,
+      "portalId": 0
+    }
+  ],
+  "solutionPath": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
